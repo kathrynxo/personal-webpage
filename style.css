@@ -1,0 +1,145 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  color: #292525;
+  background: #fffaf4;
+  font-family: Arial, Helvetica, sans-serif;
+  line-height: 1.6;
+}
+
+.hero {
+  min-height: 300px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  color: white;
+  background: linear-gradient(135deg, #86182a, #b82035);
+  border-bottom: 7px solid #e5b84b;
+}
+
+.hero-content {
+  padding: 45px 20px;
+}
+
+.eyebrow {
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  font-size: 0.85rem;
+}
+
+h1 {
+  margin: 0;
+  font-family: Georgia, serif;
+  font-size: 4rem;
+}
+
+.subtitle {
+  font-size: 1.2rem;
+}
+
+.container {
+  width: 92%;
+  max-width: 1050px;
+  margin: 38px auto;
+}
+
+.card {
+  margin-bottom: 25px;
+  padding: 30px;
+  background: white;
+  border: 1px solid #eadbd4;
+  border-radius: 14px;
+  box-shadow: 0 6px 18px rgba(85, 35, 28, 0.07);
+}
+
+h2 {
+  margin-top: 0;
+  color: #86182a;
+  font-family: Georgia, serif;
+  font-size: 1.9rem;
+}
+
+h3 {
+  color: #86182a;
+}
+
+.intro {
+  display: grid;
+  grid-template-columns: 210px 1fr;
+  gap: 30px;
+  align-items: center;
+}
+
+.portrait {
+  width: 190px;
+  height: 230px;
+  object-fit: cover;
+  object-position: center 25%;
+  border: 5px solid #f1d9ae;
+  border-radius: 12px;
+}
+
+.muted {
+  color: #6e6464;
+  font-style: italic;
+}
+
+li {
+  margin: 8px 0;
+}
+
+.table-wrapper {
+  overflow-x: auto;
+}
+
+table {
+  width: 100%;
+  min-width: 790px;
+  border-collapse: collapse;
+}
+
+th {
+  padding: 13px 12px;
+  color: white;
+  text-align: left;
+  background: #b82035;
+}
+
+td {
+  padding: 12px;
+  border-bottom: 1px solid #eadbd4;
+}
+
+tbody tr:nth-child(even) {
+  background: #fff5ef;
+}
+
+tbody tr:hover {
+  background: #fbe6c8;
+}
+
+footer {
+  padding: 25px;
+  color: white;
+  text-align: center;
+  background: #86182a;
+}
+
+@media (max-width: 650px) {
+  .intro {
+    grid-template-columns: 1fr;
+  }
+
+  h1 {
+    font-size: 2.5rem;
+  }
+
+  .portrait {
+    width: 160px;
+    height: 195px;
+  }
+}
